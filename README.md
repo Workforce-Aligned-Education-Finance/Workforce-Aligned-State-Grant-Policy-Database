@@ -37,7 +37,7 @@ The current release reflects policies active as of July 1, 2025. We view the dat
 
 If you use this database in your research, please cite it as follows:
 
-Darolia, R., Guo, C., Noh, K., Wilcox Walls, E., & Zimmer, R. (2026). *Workforce Aligned State Grant Policy Database* [Data set]. 
+Darolia, R., Guo, C., Noh, K., Wilcox Walls, E., & Zimmer, R. (2026). *Workforce Aligned State Grant Policy Database* [Data set]. [https://github.com/Workforce-Aligned-Education-Finance/Workforce-Aligned-State-Grant-Policy-Database](https://github.com/Workforce-Aligned-Education-Finance/Workforce-Aligned-State-Grant-Policy-Database)
 
 
 ## Version History
