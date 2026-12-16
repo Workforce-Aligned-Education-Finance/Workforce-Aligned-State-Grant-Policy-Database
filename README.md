@@ -1,7 +1,5 @@
 # Workforce Aligned State Grant Policy Database
 
-**University of Kentucky**
-
 ![Version](https://img.shields.io/badge/Version-1.0-blue)
 ![Coverage](https://img.shields.io/badge/Coverage-United%20States-blue)
 ![Policy Reference Date](https://img.shields.io/badge/Policy%20Reference%20Date-July%202025-blue)
