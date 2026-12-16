@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this database in your research, please cite it as follows."
+title: "Workforce Aligned State Grant Policy Database"
+type: dataset
+authors:
+  - family-names: Darolia
+    given-names: Rajeev
+    affiliation: University of Kentucky
+  - family-names: Guo
+    given-names: Chuanyi
+    affiliation: University of Kentucky
+  - family-names: Noh
+    given-names: Kangwook
+    affiliation: University of Kentucky
+  - family-names: Wilcox Walls
+    given-names: Emily
+    affiliation: University of Kentucky
+  - family-names: Zimmer
+    given-names: Ron
+    affiliation: University of Kentucky
+date-released: "2026-12-16"
+keywords:
+  - workforce development
+  - financial aid
+  - higher education
+  - workforce aligned grants
+  - dynamically aligned workforce grants
+  - state policy
