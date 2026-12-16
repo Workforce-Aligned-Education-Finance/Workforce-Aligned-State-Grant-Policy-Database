@@ -1,4 +1,4 @@
-cff-version: 1.2.0 
+cff-version: 1.2.0
 message: "If you use this database in your research, please cite it as follows."
 title: "Workforce Aligned State Grant Policy Database"
 type: dataset
@@ -19,6 +19,8 @@ authors:
     given-names: Ron
     affiliation: University of Kentucky
 date-released: "2026-12-16"
+url: "https://github.com/Workforce-Aligned-Education-Finance/Workforce-Aligned-State-Grant-Policy-Database"
+repository-code: "https://github.com/Workforce-Aligned-Education-Finance/Workforce-Aligned-State-Grant-Policy-Database"
 keywords:
   - workforce development
   - financial aid
