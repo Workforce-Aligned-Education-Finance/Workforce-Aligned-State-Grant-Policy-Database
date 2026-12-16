@@ -1,6 +1,5 @@
 # Workforce Aligned State Grant Policy Database
 
-**Martin School of Public Policy and Administration**  
 **University of Kentucky**
 
 ![Version](https://img.shields.io/badge/Version-1.0-blue)
