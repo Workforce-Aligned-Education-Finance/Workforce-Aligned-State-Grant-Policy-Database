@@ -20,8 +20,8 @@ The current release reflects policies active as of July 1, 2025. We view the dat
 
 | Resource | Description | Download |
 | --- | --- | --- |
-| Workforce Aligned State Grant Policy Database | Database of WAGs and DAWGs, including detailed policy characteristics | [Download Excel (.xlsm)](https://github.com/Workforce-Aligned-Education-Finance/Workforce-Aligned-State-Grant-Policy-Database/raw/main/Workforce_Aligned_State_Grant_v1.0_20261217.xlsm) |
-| Technical Notes | Policy definitions, inclusion criteria, data dictionary, and primary sources | [Download PDF](https://github.com/Workforce-Aligned-Education-Finance/Workforce-Aligned-State-Grant-Policy-Database/raw/main/Workforce_Aligned_State_Grant_Technical_Notes_v1.0_20261217.pdf) |
+| Workforce Aligned State Grant Policy Database | Database of WAGs and DAWGs, including detailed policy characteristics | [Download Excel (.xlsm)](https://github.com/Workforce-Aligned-Education-Finance/Workforce-Aligned-State-Grant-Policy-Database/releases/download/v1.0/Workforce_Aligned_State_Grant_v1.0_20261217.xlsm) |
+| Technical Notes | Policy definitions, inclusion criteria, data dictionary, and primary sources | [Download PDF](https://github.com/Workforce-Aligned-Education-Finance/Workforce-Aligned-State-Grant-Policy-Database/releases/download/v1.0/Workforce_Aligned_State_Grant_Technical_Notes_v1.0_20261217.pdf) |
 
 
 ## Research Team
