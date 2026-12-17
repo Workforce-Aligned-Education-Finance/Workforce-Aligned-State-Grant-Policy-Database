@@ -44,7 +44,7 @@ Darolia, R., Guo, C., Noh, K., Wilcox Walls, E., & Zimmer, R. (2026). *Workforce
 
 | Version | Release Date | Policy Reference Date | Description |
 | --- | --- | --- | --- |
-| 1.0 | December 16, 2026 | July 1, 2025 | Initial release |
+| 1.0 | December 17, 2026 | July 1, 2025 | Initial release |
 
 
 ## Feedback and Corrections
